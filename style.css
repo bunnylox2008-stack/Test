@@ -1,0 +1,60 @@
+/* Grundgestaltung der Informationswebsite */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5f8;
+    color: #222222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #17345c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #244d83;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #17345c;
+}
+
+footer {
+    background-color: #17345c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+}
